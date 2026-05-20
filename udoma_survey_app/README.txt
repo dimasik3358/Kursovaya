@@ -21,11 +21,3 @@ Email: admin@udoma.ru
 Основные таблицы базы данных:
 - users — пользователи сайта.
 - survey_responses — ответы пользователей на анкету.
-
-Настройки базы для MAMP уже прописаны в config/db.php:
-DB_HOST = 127.0.0.1
-DB_PORT = 8889
-DB_USER = root
-DB_PASS = root
-
-
